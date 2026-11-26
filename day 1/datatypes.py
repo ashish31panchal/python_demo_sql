@@ -45,3 +45,4 @@ print(myD['third'])
 myTup = (1,2,3)
 print(myTup[0])
 
+print("mu name is ashish")
